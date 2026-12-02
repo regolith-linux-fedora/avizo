@@ -16,7 +16,7 @@ BuildRequires:  pkgconfig(gtk-layer-shell-0)
 BuildRequires:  gobject-introspection-devel
 BuildRequires:  vala
 
-Requires:       pulseaudio-utils
+Requires:       (pulseaudio-utils or wireplumber)
 Requires:       light
 Requires:       playerctl
 Requires:       librsvg2
@@ -45,5 +45,5 @@ example with Sway.
 %files -f regolith-avizo.files
 
 %changelog
-* Fri Nov 20 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.8-1
+* Wed Dec 02 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.8-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
