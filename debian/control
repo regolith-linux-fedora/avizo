@@ -28,7 +28,7 @@ Depends:
  ${shlibs:Depends}, 
  ${misc:Depends},
  pulseaudio-utils | wireplumber | pamixer,
- light,
+ brightnessctl | light,
  playerctl,
  librsvg2-common
 Recommends: pulseaudio-utils
