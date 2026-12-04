@@ -12,12 +12,13 @@ BuildRequires:  meson
 BuildRequires:  gcc
 BuildRequires:  pkgconfig(glib-2.0)
 BuildRequires:  pkgconfig(gtk+-3.0)
+BuildRequires:  pkgconfig(x11)
 BuildRequires:  pkgconfig(gtk-layer-shell-0)
 BuildRequires:  gobject-introspection-devel
 BuildRequires:  vala
 
 Requires:       (pulseaudio-utils or wireplumber)
-Requires:       light
+Requires:       (brightnessctl or light)
 Requires:       playerctl
 Requires:       librsvg2
 Recommends:     pulseaudio-utils
