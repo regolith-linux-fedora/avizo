@@ -17,7 +17,7 @@ BuildRequires:  gobject-introspection-devel
 BuildRequires:  vala
 
 Requires:       (pulseaudio-utils or wireplumber)
-Requires:       light
+Requires:       (brightnessctl or light)
 Requires:       playerctl
 Requires:       librsvg2
 Recommends:     pulseaudio-utils
@@ -45,5 +45,5 @@ example with Sway.
 %files -f regolith-avizo.files
 
 %changelog
-* Wed Dec 02 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.8-1
+* Fri Dec 04 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.8-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
