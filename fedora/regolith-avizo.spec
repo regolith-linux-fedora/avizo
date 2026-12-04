@@ -12,6 +12,7 @@ BuildRequires:  meson
 BuildRequires:  gcc
 BuildRequires:  pkgconfig(glib-2.0)
 BuildRequires:  pkgconfig(gtk+-3.0)
+BuildRequires:  pkgconfig(x11)
 BuildRequires:  pkgconfig(gtk-layer-shell-0)
 BuildRequires:  gobject-introspection-devel
 BuildRequires:  vala
