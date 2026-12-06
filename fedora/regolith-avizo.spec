@@ -44,7 +44,8 @@ example with Sway.
    | sort -u | sed -E 's|^(/etc/.*)$|%config(noreplace) \1|') > regolith-avizo.files
 
 %files -f regolith-avizo.files
+%dir /etc/xdg/avizo
 
 %changelog
-* Fri Dec 04 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.8-1
+* Sat Dec 05 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.8-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
