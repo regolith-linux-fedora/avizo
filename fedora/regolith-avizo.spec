@@ -18,7 +18,7 @@ BuildRequires:  gobject-introspection-devel
 BuildRequires:  vala
 
 Requires:       (pulseaudio-utils or wireplumber)
-Requires:       (brightnessctl or light)
+Requires:       brightnessctl
 Requires:       playerctl
 Requires:       librsvg2
 Recommends:     pulseaudio-utils
@@ -47,5 +47,5 @@ example with Sway.
 %dir /etc/xdg/avizo
 
 %changelog
-* Sat Dec 05 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.8-1
+* Sun Dec 06 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.8-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
