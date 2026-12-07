@@ -17,7 +17,7 @@ BuildRequires:  pkgconfig(gtk-layer-shell-0)
 BuildRequires:  gobject-introspection-devel
 BuildRequires:  vala
 
-Requires:       (pulseaudio-utils or wireplumber)
+Requires:       (pulseaudio-utils or wireplumber or pamixer)
 Requires:       brightnessctl
 Requires:       playerctl
 Requires:       librsvg2
@@ -36,6 +36,9 @@ example with Sway.
 %set_build_flags
 %make_build -f fedora/Makefile build MESON_FLAGS="--buildtype=plain"
 
+%check
+make -f fedora/Makefile check
+
 %install
 %make_install -f fedora/Makefile PREFIX=%{_prefix} LIBDIR=%{_libdir} SYSCONFDIR=%{_sysconfdir}
 # single-binary compiled package: own everything the build installed
@@ -47,5 +50,5 @@ example with Sway.
 %dir /etc/xdg/avizo
 
 %changelog
-* Sun Dec 06 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.8-1
+* Mon Dec 07 2026 Joseph Moon <joemoonmeta@meta.com> - 0.1.8-1
 - Initial Fedora packaging generated from debian/ (Regolith Fedora POC)
